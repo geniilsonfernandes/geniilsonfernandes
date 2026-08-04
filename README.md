@@ -30,23 +30,6 @@ Desenvolvedor Front-End & Mobile com background em design, sempre focado em cria
 
 </div>
 
----
-
-### 📱 **Pantrio – Pantry Manager App**
-
-Aplicativo Mobile em Flutter para ajudar pessoas a **organizar sua despensa**, evitar desperdício e manter controle prático de tudo que possuem em casa.
-
-👉 Repositório:
-🔗 **[https://github.com/geniilsonfernandes/pantrio](https://github.com/geniilsonfernandes/pantrio)**
-
-
-## 📝 Blog & Conteúdo
-
-Alguns textos que escrevi recentemente:
-
-* [**🔹 Trabalhando e otimizando testes com mocks de componentes**](https://dev.to/geniilsonfernandes/trabalhando-e-otimizando-t-testes-com-mocks-de-componentes-1ckm)
-* [**🔹 Como testar hooks com vitest**](https://dev.to/geniilsonfernandes/como-testar-hooks-com-vitest-3149)
-
 
 <p align="center">
   <em>Keep learning, keep building.</em> 🚀
