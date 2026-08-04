@@ -16,10 +16,6 @@ class GenilsonFernandes {
 
 Desenvolvedor Front-End & Mobile com background em design, sempre focado em criar experiências digitais que resolvem problemas reais e entregam valor para as pessoas.
 
-💼 Atuei como Desenvolvedor Pleno na **Beuni Tech** e **Teamsoft**, construindo funcionalidades, definindo padrões de arquitetura, escrevendo testes e contribuindo para produtos robustos e escaláveis.
-🎨 Minha formação em design me ajuda a criar interfaces consistentes, acessíveis e focadas no usuário.
-🚀 Estou sempre estudando novas tecnologias, boas práticas, padrões de projeto e arquiteturas modernas.
-
 ---
 
 ### 🧰 Tecnologias e Ferramentas
