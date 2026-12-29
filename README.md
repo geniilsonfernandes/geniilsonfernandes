@@ -22,8 +22,10 @@ Organiza inscrições do YouTube por categoria, com playlists, anotações e rev
 
 `React` `Firebase` `PWA`
 
-### [Pantrinho](https://genilsondev.vercel.app/project/pantrinho) · em desenvolvimento
-App de despensa offline-first que sugere listas de compras com IA.
+### [Pantrinho](https://pantrinho.strnlabs.online/)
+App de despensa para a família, [disponível no Google Play](https://play.google.com/store/apps/details?id=com.strnlabs.pantrinho). Controla a validade dos alimentos, avisa antes de vencerem e mantém uma lista de compras compartilhada.
+- Funciona offline e sincroniza quando a conexão volta.
+- Lê código de barras e divide a despensa em tempo real com outras pessoas.
 
 `Flutter` `Riverpod` `Gemini` `Firebase`
 
