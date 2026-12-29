@@ -27,12 +27,6 @@ App de despensa offline-first que sugere listas de compras com IA.
 
 `Flutter` `Riverpod` `Gemini` `Firebase`
 
-## Código aberto
-
-- [**use-pagination**](https://github.com/geniilsonfernandes/use-pagination): hook de paginação para React, publicado no [npm](https://www.npmjs.com/package/use-pagination-pull).
-- [**moneyguard-api**](https://github.com/geniilsonfernandes/moneyguard-api): API de controle financeiro com Fastify, Prisma, PostgreSQL e autenticação JWT.
-- [**pango-front-end**](https://github.com/geniilsonfernandes/pango-front-end): listas de compras compartilhadas, com React, React Query e Zustand.
-
 ## Tecnologias
 
 | | |
